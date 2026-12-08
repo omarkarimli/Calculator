@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="key_ac">AC</string>
+    <string name="key_c">C</string>
+    <string name="key_mc">MC</string>
+    <string name="key_mr">MR</string>
+    <string name="key_m_plus">M+</string>
+    <string name="key_m_minus">M−</string>
+    <string name="key_ms">MS</string>
+    <string name="key_memory_indicator">M</string>
+    <string name="key_exp">EXP</string>
+    <string name="key_deg">DEG</string>
+    <string name="key_rad">RAD</string>
+    <string name="fn_sin">sin</string>
+    <string name="fn_cos">cos</string>
+    <string name="fn_tan">tan</string>
+    <string name="fn_asin">arcsin</string>
+    <string name="fn_acos">arccos</string>
+    <string name="fn_atan">arctan</string>
+    <string name="fn_sinh">sinh</string>
+    <string name="fn_cosh">cosh</string>
+    <string name="fn_tanh">tanh</string>
+    <string name="fn_log">log</string>
+    <string name="fn_ln">ln</string>
+    <string name="fn_log2">log₂</string>
+    <string name="fn_abs">abs</string>
+
+    <string name="cd_decimal">Decimal point</string>
+    <string name="cd_plus">Plus</string>
+    <string name="cd_minus">Minus</string>
+    <string name="cd_multiply">Multiply</string>
+    <string name="cd_divide">Divide</string>
+    <string name="cd_equals">Equals</string>
+    <string name="cd_percent">Percent</string>
+    <string name="cd_parentheses">Parentheses</string>
+    <string name="cd_open_paren">Open parenthesis</string>
+    <string name="cd_close_paren">Close parenthesis</string>
+    <string name="cd_all_clear">Clear all</string>
+    <string name="cd_clear_entry">Clear entry</string>
+    <string name="cd_backspace">Backspace</string>
+    <string name="cd_square">Square</string>
+    <string name="cd_cube">Cube</string>
+    <string name="cd_power">Power</string>
+    <string name="cd_sqrt">Square root</string>
+    <string name="cd_cbrt">Cube root</string>
+    <string name="cd_reciprocal">Reciprocal</string>
+    <string name="cd_factorial">Factorial</string>
+    <string name="cd_abs">Absolute value</string>
+    <string name="cd_plus_minus">Change sign</string>
+    <string name="cd_pi">Pi</string>
+    <string name="cd_euler">Euler\'s number</string>
+    <string name="cd_exp">Scientific notation exponent</string>
+    <string name="cd_e_power">e to the power of x</string>
+    <string name="cd_ten_power">10 to the power of x</string>
+    <string name="cd_sin">Sine</string>
+    <string name="cd_cos">Cosine</string>
+    <string name="cd_tan">Tangent</string>
+    <string name="cd_asin">Arcsine</string>
+    <string name="cd_acos">Arccosine</string>
+    <string name="cd_atan">Arctangent</string>
+    <string name="cd_sinh">Hyperbolic sine</string>
+    <string name="cd_cosh">Hyperbolic cosine</string>
+    <string name="cd_tanh">Hyperbolic tangent</string>
+    <string name="cd_log">Common logarithm</string>
+    <string name="cd_ln">Natural logarithm</string>
+    <string name="cd_log2">Binary logarithm</string>
+    <string name="cd_mc">Clear memory</string>
+    <string name="cd_mr">Recall memory</string>
+    <string name="cd_m_plus">Add to memory</string>
+    <string name="cd_m_minus">Subtract from memory</string>
+    <string name="cd_ms">Store in memory</string>
+    <string name="cd_memory_indicator">Memory contains a value</string>
+    <string name="cd_angle_mode_deg">Angle unit: degrees. Tap to switch to radians</string>
+    <string name="cd_angle_mode_rad">Angle unit: radians. Tap to switch to degrees</string>
+    <string name="cd_expand_scientific">Show scientific functions</string>
+    <string name="cd_collapse_scientific">Hide scientific functions</string>
+    <string name="cd_history">History</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_navigate_back">Back</string>
+    <string name="cd_expression">Expression</string>
+    <string name="cd_result">Result</string>
+    <string name="cd_swap_units">Swap units</string>
+    <string name="cd_clear_input">Clear input</string>
+    <string name="cd_copy_result">Copy result</string>
+    <string name="cd_increase_people">Add one person</string>
+    <string name="cd_decrease_people">Remove one person</string>
+
+    <string name="error_syntax">Invalid expression</string>
+    <string name="error_division_by_zero">Cannot divide by zero</string>
+    <string name="error_domain">Value is outside the function\'s domain</string>
+    <string name="error_overflow">Result is too large</string>
+    <string name="error_memory_needs_value">Enter a valid expression first</string>
+    <string name="error_below_absolute_zero">Below absolute zero</string>
+    <string name="error_negative_value">Value cannot be negative</string>
+    <string name="error_incompatible_units">These units cannot be converted</string>
+
+    <string name="menu_history">History</string>
+    <string name="menu_unit_converter">Unit Converter</string>
+    <string name="menu_settings">Settings</string>
+    <string name="title_history">History</string>
+    <string name="title_converter">Unit Converter</string>
+    <string name="title_settings">Settings</string>
+
+    <string name="history_empty_title">No calculations yet</string>
+    <string name="history_empty_body">Your calculations will appear here</string>
+    <string name="history_clear_all">Clear all</string>
+    <string name="history_clear_dialog_title">Clear history?</string>
+    <string name="history_use_expression">Use expression</string>
+    <string name="history_use_result">Use result</string>
+    <string name="history_copy_result">Copy result</string>
+    <string name="history_delete">Delete</string>
+    <string name="history_deleted">Calculation deleted</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+
+    <string name="category_area">Area</string>
+    <string name="category_length">Length</string>
+    <string name="category_temperature">Temperature</string>
+    <string name="category_volume">Volume</string>
+    <string name="category_mass">Mass</string>
+    <string name="category_data">Data</string>
+    <string name="category_speed">Speed</string>
+    <string name="category_time">Time</string>
+    <string name="category_tip">Tip</string>
+
+    <string name="converter_from">From</string>
+    <string name="converter_to">To</string>
+    <string name="converter_input_label">Value</string>
+    <string name="converter_result">Result</string>
+    <string name="converter_enter_value">Enter a value to convert</string>
+    <string name="converter_invalid_number">Enter a valid number</string>
+    <string name="converter_select_unit">Select a unit</string>
+    <string name="converter_approximate">approximate</string>
+    <string name="converter_approximation_note">Approximate: 1 month = 30 days, 1 year = 365 days.</string>
+    <string name="converter_data_note">Decimal units are based on 1000 (1 kB = 1000 B). Binary units are based on 1024 (1 KiB = 1024 B).</string>
+
+    <string name="data_group_base">Base</string>
+    <string name="data_group_decimal">Decimal (base 1000)</string>
+    <string name="data_group_binary">Binary (base 1024)</string>
+
+    <string name="tip_bill_amount">Bill amount</string>
+    <string name="tip_percentage">Tip percentage</string>
+    <string name="tip_custom">Custom</string>
+    <string name="tip_custom_label">Custom percentage</string>
+    <string name="tip_people">Number of people</string>
+    <string name="tip_amount">Tip</string>
+    <string name="tip_total">Total amount</string>
+    <string name="tip_per_person">Tip per person</string>
+    <string name="tip_total_per_person">Total per person</string>
+
+    <string name="settings_section_general">General</string>
+    <string name="settings_section_calculator">Calculator</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="language_system">System language</string>
+    <string name="settings_haptics">Haptic feedback</string>
+    <string name="settings_haptics_summary">Vibrate when buttons are pressed</string>
+    <string name="settings_sound">Button sounds</string>
+    <string name="settings_sound_summary">Play a click sound when buttons are pressed</string>
+    <string name="settings_precision">Decimal precision</string>
+    <string name="settings_angle_unit">Angle unit</string>
+    <string name="angle_degrees">Degrees</string>
+    <string name="angle_radians">Radians</string>
+    <string name="settings_clear_history">Clear calculation history</string>
+    <string name="settings_history_cleared">History cleared</string>
+
+    <string name="unit_square_meter">Square meter</string>
+    <string name="unit_symbol_square_meter">m²</string>
+    <string name="unit_square_kilometer">Square kilometer</string>
+    <string name="unit_symbol_square_kilometer">km²</string>
+    <string name="unit_square_centimeter">Square centimeter</string>
+    <string name="unit_symbol_square_centimeter">cm²</string>
+    <string name="unit_square_millimeter">Square millimeter</string>
+    <string name="unit_symbol_square_millimeter">mm²</string>
+    <string name="unit_square_mile">Square mile</string>
+    <string name="unit_symbol_square_mile">mi²</string>
+    <string name="unit_square_yard">Square yard</string>
+    <string name="unit_symbol_square_yard">yd²</string>
+    <string name="unit_square_foot">Square foot</string>
+    <string name="unit_symbol_square_foot">ft²</string>
+    <string name="unit_square_inch">Square inch</string>
+    <string name="unit_symbol_square_inch">in²</string>
+    <string name="unit_hectare">Hectare</string>
+    <string name="unit_symbol_hectare">ha</string>
+    <string name="unit_acre">Acre</string>
+    <string name="unit_symbol_acre">ac</string>
+
+    <string name="unit_meter">Meter</string>
+    <string name="unit_symbol_meter">m</string>
+    <string name="unit_kilometer">Kilometer</string>
+    <string name="unit_symbol_kilometer">km</string>
+    <string name="unit_centimeter">Centimeter</string>
+    <string name="unit_symbol_centimeter">cm</string>
+    <string name="unit_millimeter">Millimeter</string>
+    <string name="unit_symbol_millimeter">mm</string>
+    <string name="unit_micrometer">Micrometer</string>
+    <string name="unit_symbol_micrometer">µm</string>
+    <string name="unit_nanometer">Nanometer</string>
+    <string name="unit_symbol_nanometer">nm</string>
+    <string name="unit_mile">Mile</string>
+    <string name="unit_symbol_mile">mi</string>
+    <string name="unit_yard">Yard</string>
+    <string name="unit_symbol_yard">yd</string>
+    <string name="unit_foot">Foot</string>
+    <string name="unit_symbol_foot">ft</string>
+    <string name="unit_inch">Inch</string>
+    <string name="unit_symbol_inch">in</string>
+    <string name="unit_nautical_mile">Nautical mile</string>
+    <string name="unit_symbol_nautical_mile">nmi</string>
+
+    <string name="unit_celsius">Celsius</string>
+    <string name="unit_symbol_celsius">°C</string>
+    <string name="unit_fahrenheit">Fahrenheit</string>
+    <string name="unit_symbol_fahrenheit">°F</string>
+    <string name="unit_kelvin">Kelvin</string>
+    <string name="unit_symbol_kelvin">K</string>
+
+    <string name="unit_liter">Liter</string>
+    <string name="unit_symbol_liter">L</string>
+    <string name="unit_milliliter">Milliliter</string>
+    <string name="unit_symbol_milliliter">mL</string>
+    <string name="unit_cubic_meter">Cubic meter</string>
+    <string name="unit_symbol_cubic_meter">m³</string>
+    <string name="unit_cubic_centimeter">Cubic centimeter</string>
+    <string name="unit_symbol_cubic_centimeter">cm³</string>
+    <string name="unit_cubic_inch">Cubic inch</string>
+    <string name="unit_symbol_cubic_inch">in³</string>
+    <string name="unit_cubic_foot">Cubic foot</string>
+    <string name="unit_symbol_cubic_foot">ft³</string>
+    <string name="unit_us_gallon">US gallon</string>
+    <string name="unit_symbol_us_gallon">gal</string>
+    <string name="unit_us_quart">US quart</string>
+    <string name="unit_symbol_us_quart">qt</string>
+    <string name="unit_us_pint">US pint</string>
+    <string name="unit_symbol_us_pint">pt</string>
+    <string name="unit_us_cup">US cup</string>
+    <string name="unit_symbol_us_cup">cup</string>
+    <string name="unit_fluid_ounce">US fluid ounce</string>
+    <string name="unit_symbol_fluid_ounce">fl oz</string>
+
+    <string name="unit_kilogram">Kilogram</string>
+    <string name="unit_symbol_kilogram">kg</string>
+    <string name="unit_gram">Gram</string>
+    <string name="unit_symbol_gram">g</string>
+    <string name="unit_milligram">Milligram</string>
+    <string name="unit_symbol_milligram">mg</string>
+    <string name="unit_metric_ton">Metric ton</string>
+    <string name="unit_symbol_metric_ton">t</string>
+    <string name="unit_pound">Pound</string>
+    <string name="unit_symbol_pound">lb</string>
+    <string name="unit_ounce">Ounce</string>
+    <string name="unit_symbol_ounce">oz</string>
+    <string name="unit_stone">Stone</string>
+    <string name="unit_symbol_stone">st</string>
+    <string name="unit_microgram">Microgram</string>
+    <string name="unit_symbol_microgram">µg</string>
+
+    <string name="unit_bit">Bit</string>
+    <string name="unit_symbol_bit">bit</string>
+    <string name="unit_byte">Byte</string>
+    <string name="unit_symbol_byte">B</string>
+    <string name="unit_kilobyte">Kilobyte</string>
+    <string name="unit_symbol_kilobyte">kB</string>
+    <string name="unit_megabyte">Megabyte</string>
+    <string name="unit_symbol_megabyte">MB</string>
+    <string name="unit_gigabyte">Gigabyte</string>
+    <string name="unit_symbol_gigabyte">GB</string>
+    <string name="unit_terabyte">Terabyte</string>
+    <string name="unit_symbol_terabyte">TB</string>
+    <string name="unit_petabyte">Petabyte</string>
+    <string name="unit_symbol_petabyte">PB</string>
+    <string name="unit_kibibyte">Kibibyte</string>
+    <string name="unit_symbol_kibibyte">KiB</string>
+    <string name="unit_mebibyte">Mebibyte</string>
+    <string name="unit_symbol_mebibyte">MiB</string>
+    <string name="unit_gibibyte">Gibibyte</string>
+    <string name="unit_symbol_gibibyte">GiB</string>
+    <string name="unit_tebibyte">Tebibyte</string>
+    <string name="unit_symbol_tebibyte">TiB</string>
+
+    <string name="unit_meter_per_second">Meter per second</string>
+    <string name="unit_symbol_meter_per_second">m/s</string>
+    <string name="unit_kilometer_per_hour">Kilometer per hour</string>
+    <string name="unit_symbol_kilometer_per_hour">km/h</string>
+    <string name="unit_mile_per_hour">Mile per hour</string>
+    <string name="unit_symbol_mile_per_hour">mph</string>
+    <string name="unit_foot_per_second">Foot per second</string>
+    <string name="unit_symbol_foot_per_second">ft/s</string>
+    <string name="unit_knot">Knot</string>
+    <string name="unit_symbol_knot">kn</string>
+
+    <string name="unit_nanosecond">Nanosecond</string>
+    <string name="unit_symbol_nanosecond">ns</string>
+    <string name="unit_microsecond">Microsecond</string>
+    <string name="unit_symbol_microsecond">µs</string>
+    <string name="unit_millisecond">Millisecond</string>
+    <string name="unit_symbol_millisecond">ms</string>
+    <string name="unit_second">Second</string>
+    <string name="unit_symbol_second">s</string>
+    <string name="unit_minute">Minute</string>
+    <string name="unit_symbol_minute">min</string>
+    <string name="unit_hour">Hour</string>
+    <string name="unit_symbol_hour">h</string>
+    <string name="unit_day">Day</string>
+    <string name="unit_symbol_day">d</string>
+    <string name="unit_week">Week</string>
+    <string name="unit_symbol_week">wk</string>
+    <string name="unit_month">Month (30 days)</string>
+    <string name="unit_symbol_month">mo</string>
+    <string name="unit_year">Year (365 days)</string>
+    <string name="unit_symbol_year">yr</string>
+
+    <plurals name="history_count">
+        <item quantity="one">%d calculation</item>
+        <item quantity="other">%d calculations</item>
+    </plurals>
+    <plurals name="history_clear_dialog_message">
+        <item quantity="one">%d calculation will be deleted. This action cannot be undone.</item>
+        <item quantity="other">All %d calculations will be deleted. This action cannot be undone.</item>
+    </plurals>
+    <plurals name="precision_digits">
+        <item quantity="one">%d digit after the decimal point</item>
+        <item quantity="other">%d digits after the decimal point</item>
+    </plurals>
+    <plurals name="tip_people_count">
+        <item quantity="one">%d person</item>
+        <item quantity="other">%d people</item>
+    </plurals>
+    <!-- Mathematical notation and language names: the same in every language, so not translated. -->
+    <string name="label_divide" translatable="false">÷</string>
+    <string name="label_multiply" translatable="false">×</string>
+    <string name="label_minus" translatable="false">−</string>
+    <string name="label_plus" translatable="false">+</string>
+    <string name="label_equals" translatable="false">=</string>
+    <string name="label_percent" translatable="false">%</string>
+    <string name="label_parentheses" translatable="false">( )</string>
+    <string name="label_open" translatable="false">(</string>
+    <string name="label_close" translatable="false">)</string>
+    <string name="label_square" translatable="false">x²</string>
+    <string name="label_cube" translatable="false">x³</string>
+    <string name="label_power" translatable="false">xʸ</string>
+    <string name="label_sqrt" translatable="false">√</string>
+    <string name="label_cbrt" translatable="false">∛</string>
+    <string name="label_reciprocal" translatable="false">1/x</string>
+    <string name="label_factorial" translatable="false">n!</string>
+    <string name="label_abs" translatable="false">|x|</string>
+    <string name="label_plus_minus" translatable="false">±</string>
+    <string name="label_pi" translatable="false">π</string>
+    <string name="label_e" translatable="false">e</string>
+    <string name="label_e_power" translatable="false">eˣ</string>
+    <string name="label_ten_power" translatable="false">10ˣ</string>
+    <string name="language_english" translatable="false">English</string>
+    <string name="language_azerbaijani" translatable="false">Azərbaycanca</string>
+    <string name="language_russian" translatable="false">Русский</string>
+</resources>

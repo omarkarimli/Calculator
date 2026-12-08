@@ -1,0 +1,855 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:viewportWidth="512"
+    android:viewportHeight="512"
+    android:width="24dp"
+    android:height="24dp">
+    <path
+        android:pathData="M90.5 7L94 7.5L90.5 8L90.5 7Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M138.5 7L144.5 8L149 11L153 18.5L153 85.5L152 85.5L152 18.5L144.5 9L138.5 8L138.5 7Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M87.5 8L89 8.5L83 12.5L79.5 20L79 17.5L85.5 9L87.5 8Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M10.5 86L15 86.5Q7 86.5 4 91.5L0.5 99L0 96.5L6.5 88L10.5 86Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M216.5 86L220.5 86L228 90L232 97.5L232 148.5L224.5 158L220.5 160L153 160L153 227.5L149 235L141.5 239L90.5 239L81 232.5L79 226.5L80 226.5L83 234L90.5 238L141.5 238L150 231.5L152 227.5L152 160.5L153.5 159L220.5 159L229 152.5L231 148.5L231 97.5L224.5 89Q222.2 86.3 216.5 87L216.5 86Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M291.5 86L295 86.5Q286 87 283 93.5L281 97.5L281 148.5L287.5 157L291.5 159L500.5 159L508 155L511.5 146L512 149.5L506.5 157L500.5 160L291.5 160L282 152.5L280 148.5L280 97.5L284 90L291.5 86Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M497.5 86Q506.6 86.4 510 92.5L512 98.5L511 98.5Q510.3 92.7 506.5 90Q504.3 86.3 497.5 87L497.5 86Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M0.5 147L4 155L11.5 159L79 159.5L11.5 160L2 153.5Q-1 151 0.5 147Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M388.5 256L396 256.5L388.5 257L388.5 256Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M382.5 257L386 257.5L382.5 258L382.5 257Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M397.5 257L401 257.5L397.5 258L397.5 257Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M376.5 259L378 259.5Q367.8 263.3 362 271.5Q356.9 277.4 355.5 287L355 283.5Q359 270 369.5 263L376.5 259Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M405.5 259Q416.2 262.8 422 271.5L426 279.5L425 279.5Q421.5 269.5 413.5 264L405.5 260L405.5 259Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M56.5 279L64 279.5L56.5 280L56.5 279Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M168.5 279L175 279.5L168.5 280L168.5 279Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M53.5 280L55 280.5L51.5 282L17 316.5L15.5 320L15 318.5L17 314.5L49.5 282L53.5 280Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M65.5 280L68.5 281L115.5 328L163.5 281L161.5 284L115.5 329L68.5 282L65.5 281L65.5 280Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M179.5 281L215 315.5L217 321.5L216 321.5L213 314.5L181.5 283L179.5 281Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M427.5 284L428 287.5L427 287.5L427.5 284Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M354.5 289L355 298.5L354 298.5L354.5 289Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M428.5 289L429 297.5L428 297.5L428.5 289Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M427.5 299L428 303.5Q424.3 315.8 415.5 323L403.5 329L403.5 328Q415.8 324.3 422 314.5Q426.5 308.5 427.5 299Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M355.5 300Q358.6 316.4 370.5 324L380 328.5L378.5 329Q369 325.5 363 318.5L356 306.5L355.5 300Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M14.5 321L15 328.5L14 328.5L14.5 321Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M216.5 328L217 330.5L215 334.5L169 381.5L216 428.5L217 432.5L216 432.5L215 428.5L168 380.5L214 334.5L216.5 328Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M381.5 329L384 329.5L381.5 330L381.5 329Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M399.5 329L402 329.5L399.5 330L399.5 329Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M15.5 330L17 333.5L64 380.5L22.5 423L23 421.5L62 380.5L17 335.5L15.5 330Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M385.5 330L398 330.5L385.5 331L385.5 330Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M286.5 344L289 344.5L286.5 345L286.5 344Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M494.5 344Q502.6 345.4 506 351.5L507 355.5L506 355.5Q505.4 349.2 500.5 347L494.5 345L494.5 344Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M283.5 345L285 345.5L278 351.5L276 356.5L275.5 405L275 356.5Q277.1 348.6 283.5 345Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M507.5 357L508 403.5L507 403.5L507.5 357Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M506.5 405L507 407.5L501.5 415L495.5 418L287.5 418L278 411.5L276 406.5L277 406.5L281.5 414L287.5 417L495.5 417L503 413L506.5 405Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M21.5 424L22 425.5L20.5 428L20 426.5L21.5 424Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M19.5 429L20 431.5L19 431.5L19.5 429Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M383.5 431L391 431.5L380.5 433L380.5 432L383.5 431Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M392.5 431L403.5 432Q415.1 436.4 422 445.5L426 453.5L425 453.5Q422.1 443.9 414.5 439L403.5 433L392.5 432L392.5 431Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M115.5 433L156.5 473L165 476.5L162.5 477L152.5 471L115.5 434L75.5 474L66.5 478L61.5 478L61.5 477L66.5 477L76.5 472L115.5 433Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M377.5 433L379 433.5Q368.9 436.9 363 444.5L357.5 454L357 452.5Q361 443.5 368.5 438L377.5 433Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M18.5 434L19 438.5L18 438.5L18.5 434Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M217.5 435L218 438.5L217 438.5L217.5 435Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M216.5 440L217 442.5L215 446.5L189.5 472L184.5 475L185.5 473L189.5 471L213 447.5L216.5 440Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M19.5 441L21 446.5L20 446.5L19.5 441Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M21.5 448L24 452.5L44.5 473L47 474.5L45.5 474L23 452.5L21.5 448Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M355.5 458L356 461.5L355 461.5L355.5 458Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M427.5 458L428 461.5L427 461.5L427.5 458Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M354.5 463L355 472.5L354 472.5L354.5 463Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M428.5 463L429 472.5L428 472.5L428.5 463Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M355.5 474L356 477.5L355 477.5L355.5 474Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M427.5 474L428 477.5L427 477.5L427.5 474Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M48.5 475L59 477.5L53.5 478L48.5 476L48.5 475Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M181.5 475L183 475.5L178.5 477L178.5 476L181.5 475Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M166.5 477L177 477.5L166.5 478L166.5 477Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M357.5 482Q361 491.5 368.5 497Q375.3 503.3 387 504.5L382.5 505Q368.4 501.1 361 490.5L357 483.5L357.5 482Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M425.5 482L426 483.5Q421.7 493.2 413.5 499Q407.3 504.3 396.5 505L396.5 504L400.5 504L408.5 501L421 490.5L425.5 482Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M390.5 505L393 505.5L390.5 506L390.5 505Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.5372549"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.5372549"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M94.5 7L138 7.5L94.5 8L94.5 7Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M144.5 9L145.5 11L144.5 9Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M84.5 11L83.5 13L84.5 11Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M148.5 13L149.5 15L148.5 13Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M79.5 20L80 22.5L79 22.5L79.5 20Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M15.5 86L79 86.5L15.5 87L15.5 86Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M152.5 86L216 86.5L152.5 87L152.5 86Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M295.5 86L497 86.5L295.5 87L295.5 86Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M288.5 88L287.5 90L288.5 88Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M5.5 90L4.5 92L5.5 90Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M506.5 90L507.5 92L506.5 90Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M227.5 92L228.5 94L227.5 92Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M284.5 92L283.5 94L284.5 92Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M0.5 99L1 101.5L0 101.5L0.5 99Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M511.5 99L512 101.5L511 101.5L511.5 99Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M0.5 144L1 146.5L0 146.5L0.5 144Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M228.5 152L227.5 154L228.5 152Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M283.5 152L284.5 154L283.5 152Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M225.5 155L224.5 157L225.5 155Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M286.5 155L287.5 157L286.5 155Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M79.5 223L80 225.5L79 225.5L79.5 223Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M149.5 231L148.5 233L149.5 231Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M146.5 234L145.5 236L146.5 234Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M369.5 264L367.5 267L369.5 264Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M413.5 264L415.5 267L413.5 264Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M364.5 269L362.5 272L364.5 269Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M418.5 269L420.5 272L418.5 269Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M164.5 281L163.5 283L164.5 281Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M178.5 281L179.5 283L178.5 281Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M68.5 282L69.5 284L68.5 282Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M181.5 283L212.5 315L181.5 283Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M160.5 284L116.5 329L160.5 284Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M361.5 314L362.5 316L361.5 314Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M421.5 314L420.5 316L421.5 314Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M216.5 322L217 327.5L216 327.5L216.5 322Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M369.5 322L370.5 324L369.5 322Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M413.5 322L412.5 324L413.5 322Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M372.5 324L373.5 326L372.5 324Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M410.5 324L409.5 326L410.5 324Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M213.5 334L168 380.5L181 394.5L167 381.5L213.5 334Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M283.5 346L281.5 349L283.5 346Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M500.5 347L504.5 352L500.5 347Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M279.5 350L278.5 352L279.5 350Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M63.5 381L25.5 420L63.5 381Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M280.5 412L281.5 414L280.5 412Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M23.5 422L22.5 424L23.5 422Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M213.5 427L214.5 429L213.5 427Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M19.5 432L20 434.5L19 434.5L19.5 432Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M115.5 432L76.5 472L115.5 432Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M368.5 439L363.5 445L368.5 439Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M414.5 439L419.5 445L414.5 439Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M212.5 447L189.5 471L212.5 447Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M361.5 447L360.5 449L361.5 447Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M421.5 447L422.5 449L421.5 447Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M24.5 452L44.5 473L24.5 452Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M155.5 471L156.5 473L155.5 471Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M360.5 487L361.5 489L360.5 487Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M422.5 487L421.5 489L422.5 487Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M362.5 490L368.5 497L362.5 490Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M420.5 490L414.5 497L420.5 490Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:fillAlpha="0.9960784"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeAlpha="0.9960784"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M90.5 8L140.5 8L148 12.5L152 19.5L152 87L219.5 87L227 91.5L231 98.5L231 147.5L227 155L219.5 159L152 159L152 226.5L148 234L140.5 238L91.5 238Q85 236.5 82 231.5L79 222.5L79 159L12.5 159Q6 157.5 3 152.5L0 143.5L0 102.5L3 93.5L7.5 89L11.5 87L79 87L79 23.5L82 14.5L86.5 10L90.5 8Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M292.5 87L500.5 87L509 93.5L512 102.5L512 143.5L509 152.5L504.5 157L499.5 159L292.5 159L285 155L281 147.5L281 98.5L286.5 90L292.5 87Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M388.5 257Q409 257 418 268.5Q428.3 277.7 428 297.5Q425.4 313.9 414.5 322L401.5 329L386.5 330Q371 327 363 316.5Q354.4 307.6 355 289.5Q357.6 275.1 366.5 267L379.5 259L388.5 257Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M56.5 280Q66.5 279 70.5 284L116.5 329L162.5 283Q166 279 174.5 280L180.5 283L214 316.5Q217.5 320.5 216 329.5L214 333.5L167 381.5L213 426.5Q216.7 430.3 217 437.5L214 445.5L187.5 472L176.5 477L167.5 477L154.5 471L115.5 432L74.5 473Q68.2 478.7 54.5 477L46.5 474L23 450.5Q19.2 444.8 19 435.5L21 426.5L24 421.5L64 380.5L18 334.5L15 328.5L15 321.5L18 315.5L50.5 283L56.5 280Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M291.5 344L491.5 344L498.5 346L505 352.5L507 358.5L507 403.5Q505.5 410.4 500.5 414L494.5 417L288.5 417Q282 415.5 279 410.5L276 403.5L276 357.5L280 349L286.5 345L291.5 344Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M384.5 432Q395.4 430.6 402.5 433Q414.4 437.1 421 446.5Q428.4 455.1 428 471.5Q425 489.5 412.5 498Q404.4 504.9 389.5 505L373.5 500L362 489.5Q354.6 480.9 355 464.5Q358 446.5 370.5 438L384.5 432Z"
+        android:fillColor="@color/ic_launcher_foreground_color"
+        android:strokeColor="@color/ic_launcher_foreground_color"
+        android:strokeWidth="1" />
+</vector>
