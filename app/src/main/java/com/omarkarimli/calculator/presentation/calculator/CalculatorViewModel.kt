@@ -114,11 +114,15 @@ class CalculatorViewModel @Inject constructor(
         ).withPreview()
     }
 
-    private fun evaluate() {
+    /**
+     * Runs "=": shows the result, keeps the expression above it and saves it to history.
+     * Returns the evaluated number, or null when there was nothing to evaluate or it failed.
+     */
+    private fun evaluate(): Double? {
         val current = _state.value
-        if (current.atoms.isEmpty() || current.isResultShown) return
+        if (current.atoms.isEmpty() || current.isResultShown) return null
         val expression = current.expression
-        when (val result = evaluateExpression(expression, current.angleMode, precision)) {
+        return when (val result = evaluateExpression(expression, current.angleMode, precision)) {
             is Evaluation.Value -> {
                 setState {
                     copy(
@@ -130,8 +134,12 @@ class CalculatorViewModel @Inject constructor(
                     )
                 }
                 viewModelScope.launch { addHistory(expression, result.text) }
+                result.number
             }
-            is Evaluation.Error -> setState { copy(error = result.error, preview = null) }
+            is Evaluation.Error -> {
+                setState { copy(error = result.error, preview = null) }
+                null
+            }
         }
     }
 
@@ -142,8 +150,18 @@ class CalculatorViewModel @Inject constructor(
         return (evaluateExpression(s.expression, s.angleMode, precision) as? Evaluation.Value)?.number
     }
 
+    /**
+     * M+, M− and MS work like a physical calculator: a pending expression is evaluated first,
+     * exactly as if "=" were pressed, and the result goes to memory. MC only clears memory.
+     */
     private fun memory(operation: MemoryOperation) {
-        val value = if (operation == MemoryOperation.CLEAR) null else currentValue()
+        val value = when {
+            operation == MemoryOperation.CLEAR -> null
+            _state.value.isResultShown -> currentValue()
+            _state.value.atoms.isEmpty() -> null
+            // On an error the message is already on screen, so memory is left as it is.
+            else -> evaluate() ?: return
+        }
         viewModelScope.launch {
             val ok = updateMemory(operation, value)
             if (!ok) _effects.send(CalculatorEffect.MemoryNeedsValue)

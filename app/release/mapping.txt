@@ -3,8 +3,8 @@
 # min_api: 24
 # common_typos_disable
 # {"id":"com.android.tools.r8.mapping","version":"2.2"}
-# pg_map_id: 6b11ef3d88dc9b6697d20788a559c4aa26b1d2f686eef0e04d3ada3b23decb94
-# pg_map_hash: SHA-256 6b11ef3d88dc9b6697d20788a559c4aa26b1d2f686eef0e04d3ada3b23decb94
+# pg_map_id: 32faf3f881c90a8912163d78b2050f0dfb90ba58e677240be8913ecc4df174d5
+# pg_map_hash: SHA-256 32faf3f881c90a8912163d78b2050f0dfb90ba58e677240be8913ecc4df174d5
 _COROUTINE.ArtificialStackFrames -> R8$$REMOVED$$CLASS$$0:
 # {"id":"sourceFile","fileName":"CoroutineDebugging.kt"}
 _COROUTINE.ArtificialStackFramesUnsafe -> nh:
@@ -44580,39 +44580,39 @@ androidx.compose.foundation.AbstractClickableNode$handlePressInteractionCancel$1
     1370:1371:java.lang.Object kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsKt.getCOROUTINE_SUSPENDED():57:57 -> r
     1370:1371:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$evaluate$2.invokeSuspend(java.lang.Object):0 -> r
     1370:1371:java.lang.Object AbstractClickableNode$handlePressInteractionCancel$1$1$1.invokeSuspend(java.lang.Object):0 -> r
-    1372:1394:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$evaluate$2.invokeSuspend(java.lang.Object):132:132 -> r
+    1372:1394:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$evaluate$2.invokeSuspend(java.lang.Object):136:136 -> r
     1372:1394:java.lang.Object AbstractClickableNode$handlePressInteractionCancel$1$1$1.invokeSuspend(java.lang.Object):0 -> r
     1395:1396:com.omarkarimli.calculator.domain.usecase.history.AddHistoryUseCase com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel.access$getAddHistory$p(com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel):36:36 -> r
-    1395:1396:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$evaluate$2.invokeSuspend(java.lang.Object):132 -> r
+    1395:1396:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$evaluate$2.invokeSuspend(java.lang.Object):136 -> r
     1395:1396:java.lang.Object AbstractClickableNode$handlePressInteractionCancel$1$1$1.invokeSuspend(java.lang.Object):0 -> r
-    1397:1404:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$evaluate$2.invokeSuspend(java.lang.Object):132:132 -> r
+    1397:1404:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$evaluate$2.invokeSuspend(java.lang.Object):136:136 -> r
     1397:1404:java.lang.Object AbstractClickableNode$handlePressInteractionCancel$1$1$1.invokeSuspend(java.lang.Object):0 -> r
     1405:1406:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.Evaluation$Value.getText():15:15 -> r
-    1405:1406:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$evaluate$2.invokeSuspend(java.lang.Object):132 -> r
+    1405:1406:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$evaluate$2.invokeSuspend(java.lang.Object):136 -> r
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
     1405:1406:java.lang.Object AbstractClickableNode$handlePressInteractionCancel$1$1$1.invokeSuspend(java.lang.Object):0 -> r
-    1407:1408:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$evaluate$2.invokeSuspend(java.lang.Object):132:132 -> r
+    1407:1408:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$evaluate$2.invokeSuspend(java.lang.Object):136:136 -> r
     1407:1408:java.lang.Object AbstractClickableNode$handlePressInteractionCancel$1$1$1.invokeSuspend(java.lang.Object):0 -> r
     1409:1412:java.lang.Object com.omarkarimli.calculator.domain.usecase.history.AddHistoryUseCase.invoke$default(com.omarkarimli.calculator.domain.usecase.history.AddHistoryUseCase,java.lang.String,java.lang.String,long,kotlin.coroutines.Continuation,int,java.lang.Object):16:16 -> r
-    1409:1412:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$evaluate$2.invokeSuspend(java.lang.Object):132 -> r
+    1409:1412:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$evaluate$2.invokeSuspend(java.lang.Object):136 -> r
     1409:1412:java.lang.Object AbstractClickableNode$handlePressInteractionCancel$1$1$1.invokeSuspend(java.lang.Object):0 -> r
     1413:1415:java.lang.Object com.omarkarimli.calculator.domain.usecase.history.AddHistoryUseCase.invoke$default(com.omarkarimli.calculator.domain.usecase.history.AddHistoryUseCase,java.lang.String,java.lang.String,long,kotlin.coroutines.Continuation,int,java.lang.Object):13:13 -> r
-    1413:1415:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$evaluate$2.invokeSuspend(java.lang.Object):132 -> r
+    1413:1415:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$evaluate$2.invokeSuspend(java.lang.Object):136 -> r
     1413:1415:java.lang.Object AbstractClickableNode$handlePressInteractionCancel$1$1$1.invokeSuspend(java.lang.Object):0 -> r
     1416:1427:java.lang.Object com.omarkarimli.calculator.domain.usecase.history.AddHistoryUseCase.invoke(java.lang.String,java.lang.String,long,kotlin.coroutines.Continuation):18:18 -> r
     1416:1427:java.lang.Object com.omarkarimli.calculator.domain.usecase.history.AddHistoryUseCase.invoke$default(com.omarkarimli.calculator.domain.usecase.history.AddHistoryUseCase,java.lang.String,java.lang.String,long,kotlin.coroutines.Continuation,int,java.lang.Object):13 -> r
-    1416:1427:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$evaluate$2.invokeSuspend(java.lang.Object):132 -> r
+    1416:1427:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$evaluate$2.invokeSuspend(java.lang.Object):136 -> r
     1416:1427:java.lang.Object AbstractClickableNode$handlePressInteractionCancel$1$1$1.invokeSuspend(java.lang.Object):0 -> r
     1428:1433:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> r
     1428:1433:java.lang.Object com.omarkarimli.calculator.domain.usecase.history.AddHistoryUseCase.invoke(java.lang.String,java.lang.String,long,kotlin.coroutines.Continuation):18 -> r
     1428:1433:java.lang.Object com.omarkarimli.calculator.domain.usecase.history.AddHistoryUseCase.invoke$default(com.omarkarimli.calculator.domain.usecase.history.AddHistoryUseCase,java.lang.String,java.lang.String,long,kotlin.coroutines.Continuation,int,java.lang.Object):13 -> r
-    1428:1433:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$evaluate$2.invokeSuspend(java.lang.Object):132 -> r
+    1428:1433:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$evaluate$2.invokeSuspend(java.lang.Object):136 -> r
     1428:1433:java.lang.Object AbstractClickableNode$handlePressInteractionCancel$1$1$1.invokeSuspend(java.lang.Object):0 -> r
     1434:1444:java.lang.Object com.omarkarimli.calculator.domain.usecase.history.AddHistoryUseCase.invoke(java.lang.String,java.lang.String,long,kotlin.coroutines.Continuation):19:19 -> r
     1434:1444:java.lang.Object com.omarkarimli.calculator.domain.usecase.history.AddHistoryUseCase.invoke$default(com.omarkarimli.calculator.domain.usecase.history.AddHistoryUseCase,java.lang.String,java.lang.String,long,kotlin.coroutines.Continuation,int,java.lang.Object):13 -> r
-    1434:1444:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$evaluate$2.invokeSuspend(java.lang.Object):132 -> r
+    1434:1444:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$evaluate$2.invokeSuspend(java.lang.Object):136 -> r
     1434:1444:java.lang.Object AbstractClickableNode$handlePressInteractionCancel$1$1$1.invokeSuspend(java.lang.Object):0 -> r
-    1445:1447:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$evaluate$2.invokeSuspend(java.lang.Object):132:132 -> r
+    1445:1447:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$evaluate$2.invokeSuspend(java.lang.Object):136:136 -> r
     1445:1447:java.lang.Object AbstractClickableNode$handlePressInteractionCancel$1$1$1.invokeSuspend(java.lang.Object):0 -> r
     1448:1449:java.lang.Object kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsKt.getCOROUTINE_SUSPENDED():57:57 -> r
     1448:1449:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorScreenKt$CalculatorRoute$3$1.invokeSuspend(java.lang.Object):0 -> r
@@ -108644,19 +108644,19 @@ androidx.compose.material3.internal.BasicTooltipKt$handleGestures$1$1$1$3 -> mj:
     626:631:java.lang.Object kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsKt.getCOROUTINE_SUSPENDED():57:57 -> r
     626:631:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$memory$1.invokeSuspend(java.lang.Object):0 -> r
     626:631:java.lang.Object BasicTooltipKt$handleGestures$1$1$1$3.invokeSuspend(java.lang.Object):0 -> r
-    632:658:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$memory$1.invokeSuspend(java.lang.Object):147:147 -> r
+    632:658:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$memory$1.invokeSuspend(java.lang.Object):165:165 -> r
     632:658:java.lang.Object BasicTooltipKt$handleGestures$1$1$1$3.invokeSuspend(java.lang.Object):0 -> r
     659:660:com.omarkarimli.calculator.domain.usecase.memory.UpdateMemoryUseCase com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel.access$getUpdateMemory$p(com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel):36:36 -> r
-    659:660:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$memory$1.invokeSuspend(java.lang.Object):148 -> r
+    659:660:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$memory$1.invokeSuspend(java.lang.Object):166 -> r
     659:660:java.lang.Object BasicTooltipKt$handleGestures$1$1$1$3.invokeSuspend(java.lang.Object):0 -> r
-    661:685:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$memory$1.invokeSuspend(java.lang.Object):148:148 -> r
+    661:685:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$memory$1.invokeSuspend(java.lang.Object):166:166 -> r
     661:685:java.lang.Object BasicTooltipKt$handleGestures$1$1$1$3.invokeSuspend(java.lang.Object):0 -> r
     686:687:kotlinx.coroutines.channels.Channel com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel.access$get_effects$p(com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel):36:36 -> r
-    686:687:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$memory$1.invokeSuspend(java.lang.Object):149 -> r
+    686:687:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$memory$1.invokeSuspend(java.lang.Object):167 -> r
     686:687:java.lang.Object BasicTooltipKt$handleGestures$1$1$1$3.invokeSuspend(java.lang.Object):0 -> r
-    688:700:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$memory$1.invokeSuspend(java.lang.Object):149:149 -> r
+    688:700:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$memory$1.invokeSuspend(java.lang.Object):167:167 -> r
     688:700:java.lang.Object BasicTooltipKt$handleGestures$1$1$1$3.invokeSuspend(java.lang.Object):0 -> r
-    701:703:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$memory$1.invokeSuspend(java.lang.Object):150:150 -> r
+    701:703:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$memory$1.invokeSuspend(java.lang.Object):168:168 -> r
     701:703:java.lang.Object BasicTooltipKt$handleGestures$1$1$1$3.invokeSuspend(java.lang.Object):0 -> r
     704:715:java.lang.Object kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsKt.getCOROUTINE_SUSPENDED():57:57 -> r
     704:715:java.lang.Object invokeSuspend(java.lang.Object):0 -> r
@@ -262357,349 +262357,324 @@ com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel -> bp:
     151:163:void <init>(androidx.lifecycle.SavedStateHandle,com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase,com.omarkarimli.calculator.domain.usecase.calculator.EvaluateExpressionUseCase,com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase,com.omarkarimli.calculator.domain.usecase.calculator.FormatNumberUseCase,com.omarkarimli.calculator.domain.usecase.history.AddHistoryUseCase,com.omarkarimli.calculator.domain.usecase.memory.ObserveMemoryUseCase,com.omarkarimli.calculator.domain.usecase.memory.RecallMemoryUseCase,com.omarkarimli.calculator.domain.usecase.memory.UpdateMemoryUseCase,com.omarkarimli.calculator.domain.usecase.settings.ObservePreferencesUseCase,com.omarkarimli.calculator.domain.usecase.settings.SetAngleModeUseCase):79:79 -> <init>
     164:167:kotlinx.coroutines.Job kotlinx.coroutines.BuildersKt.launch$default(kotlinx.coroutines.CoroutineScope,kotlin.coroutines.CoroutineContext,kotlinx.coroutines.CoroutineStart,kotlin.jvm.functions.Function2,int,java.lang.Object):1:1 -> <init>
     164:167:void <init>(androidx.lifecycle.SavedStateHandle,com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase,com.omarkarimli.calculator.domain.usecase.calculator.EvaluateExpressionUseCase,com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase,com.omarkarimli.calculator.domain.usecase.calculator.FormatNumberUseCase,com.omarkarimli.calculator.domain.usecase.history.AddHistoryUseCase,com.omarkarimli.calculator.domain.usecase.memory.ObserveMemoryUseCase,com.omarkarimli.calculator.domain.usecase.memory.RecallMemoryUseCase,com.omarkarimli.calculator.domain.usecase.memory.UpdateMemoryUseCase,com.omarkarimli.calculator.domain.usecase.settings.ObservePreferencesUseCase,com.omarkarimli.calculator.domain.usecase.settings.SetAngleModeUseCase):79 -> <init>
-    5:25:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86:86 -> e
+    3:10:java.lang.Double evaluate():122:122 -> e
+    11:12:java.util.List com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAtoms():12:12 -> e
+    11:12:java.lang.Double evaluate():123 -> e
+      # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
+    13:18:java.lang.Double evaluate():123:123 -> e
+    19:22:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.isResultShown():16:16 -> e
+    19:22:java.lang.Double evaluate():123 -> e
+    23:26:java.lang.Double evaluate():124:124 -> e
+    27:28:com.omarkarimli.calculator.domain.model.AngleMode com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAngleMode():17:17 -> e
+    27:28:java.lang.Double evaluate():125 -> e
+    29:36:java.lang.Double evaluate():125:125 -> e
+    37:50:java.lang.Double evaluate():126:126 -> e
+    51:55:java.lang.Double evaluate():255:255 -> e
+    56:58:java.lang.Double evaluate():256:256 -> e
+    59:61:java.lang.Double evaluate():129:129 -> e
+    62:63:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.Evaluation$Value.getText():15:15 -> e
+    62:63:java.lang.Double evaluate():129 -> e
+      # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
+    64:104:java.lang.Double evaluate():129:129 -> e
+    105:108:java.lang.Double evaluate():128:128 -> e
+    109:114:java.lang.Double evaluate():257:257 -> e
+    115:120:java.lang.Double evaluate():259:259 -> e
+    121:122:java.lang.Double evaluate():260:260 -> e
+    123:124:java.util.List com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAtoms():12:12 -> e
+    123:124:java.lang.Double evaluate():260 -> e
+      # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
+    125:130:java.lang.Double evaluate():260:260 -> e
+    131:132:java.lang.String com.omarkarimli.calculator.presentation.calculator.CalculatorState.getPreviousExpression():13:13 -> e
+    131:132:java.lang.Double evaluate():261 -> e
+    133:135:java.lang.Double evaluate():261:261 -> e
+    136:137:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.isResultShown():16:16 -> e
+    136:137:java.lang.Double evaluate():262 -> e
+    138:146:java.lang.Double evaluate():262:262 -> e
+    147:148:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.getScientificExpanded():19:19 -> e
+    147:148:java.lang.Double evaluate():263 -> e
+    149:157:java.lang.Double evaluate():263:263 -> e
+    158:176:java.lang.Double evaluate():136:136 -> e
+    177:179:kotlinx.coroutines.Job kotlinx.coroutines.BuildersKt.launch$default(kotlinx.coroutines.CoroutineScope,kotlin.coroutines.CoroutineContext,kotlinx.coroutines.CoroutineStart,kotlin.jvm.functions.Function2,int,java.lang.Object):1:1 -> e
+    177:179:java.lang.Double evaluate():136 -> e
+    180:181:double com.omarkarimli.calculator.domain.usecase.calculator.Evaluation$Value.getNumber():15:15 -> e
+    180:181:java.lang.Double evaluate():137 -> e
+      # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
+    182:206:java.lang.Double evaluate():137:137 -> e
+    207:210:java.lang.Double evaluate():139:139 -> e
+    211:214:java.lang.Double evaluate():267:267 -> e
+    215:217:java.lang.Double evaluate():268:268 -> e
+    218:220:java.lang.Double evaluate():140:140 -> e
+    221:241:com.omarkarimli.calculator.domain.model.CalculationError com.omarkarimli.calculator.domain.usecase.calculator.Evaluation$Error.getError():16:16 -> e
+    221:241:java.lang.Double evaluate():140 -> e
+      # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
+    242:245:java.lang.Double evaluate():140:140 -> e
+    246:251:java.lang.Double evaluate():269:269 -> e
+    252:257:java.lang.Double evaluate():271:271 -> e
+    258:259:java.lang.Double evaluate():272:272 -> e
+    260:261:java.util.List com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAtoms():12:12 -> e
+    260:261:java.lang.Double evaluate():272 -> e
+      # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
+    262:267:java.lang.Double evaluate():272:272 -> e
+    268:269:java.lang.String com.omarkarimli.calculator.presentation.calculator.CalculatorState.getPreviousExpression():13:13 -> e
+    268:269:java.lang.Double evaluate():273 -> e
+    270:272:java.lang.Double evaluate():273:273 -> e
+    273:274:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.isResultShown():16:16 -> e
+    273:274:java.lang.Double evaluate():274 -> e
+    275:281:java.lang.Double evaluate():274:274 -> e
+    282:283:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.getScientificExpanded():19:19 -> e
+    282:283:java.lang.Double evaluate():275 -> e
+    284:291:java.lang.Double evaluate():275:275 -> e
+    292:298:java.lang.Double evaluate():125:125 -> e
+    5:25:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86:86 -> f
       # {"id":"com.android.tools.r8.residualsignature","signature":"(Leo;)V"}
-    26:27:com.omarkarimli.calculator.domain.editor.EditAction com.omarkarimli.calculator.presentation.calculator.CalculatorIntent$Edit.getAction():28:28 -> e
-    26:27:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
+    26:27:com.omarkarimli.calculator.domain.editor.EditAction com.omarkarimli.calculator.presentation.calculator.CalculatorIntent$Edit.getAction():28:28 -> f
+    26:27:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
-    28:31:void edit(com.omarkarimli.calculator.domain.editor.EditAction):225:225 -> e
-    28:31:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    32:34:void edit(com.omarkarimli.calculator.domain.editor.EditAction):226:226 -> e
-    32:34:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    35:38:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.isResultShown():16:16 -> e
-    35:38:void edit(com.omarkarimli.calculator.domain.editor.EditAction):107 -> e
+    28:31:void edit(com.omarkarimli.calculator.domain.editor.EditAction):243:243 -> f
+    28:31:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    32:34:void edit(com.omarkarimli.calculator.domain.editor.EditAction):244:244 -> f
+    32:34:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    35:38:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.isResultShown():16:16 -> f
+    35:38:void edit(com.omarkarimli.calculator.domain.editor.EditAction):107 -> f
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
-    35:38:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    39:47:void edit(com.omarkarimli.calculator.domain.editor.EditAction):107:107 -> e
-    39:47:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    48:49:java.util.List com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAtoms():12:12 -> e
-    48:49:void edit(com.omarkarimli.calculator.domain.editor.EditAction):107 -> e
-    48:49:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    50:51:void edit(com.omarkarimli.calculator.domain.editor.EditAction):108:108 -> e
-    50:51:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    52:55:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> e
-    52:55:void edit(com.omarkarimli.calculator.domain.editor.EditAction):108 -> e
-    52:55:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    56:58:void edit(com.omarkarimli.calculator.domain.editor.EditAction):110:110 -> e
-    56:58:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    59:71:java.util.List com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.invoke(java.util.List,com.omarkarimli.calculator.domain.editor.EditAction):52:52 -> e
-    59:71:void edit(com.omarkarimli.calculator.domain.editor.EditAction):110 -> e
-    59:71:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    72:75:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.isResultShown():16:16 -> e
-    72:75:void edit(com.omarkarimli.calculator.domain.editor.EditAction):112 -> e
-    72:75:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    76:81:void edit(com.omarkarimli.calculator.domain.editor.EditAction):112:112 -> e
-    76:81:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    82:101:java.lang.String com.omarkarimli.calculator.presentation.calculator.CalculatorState.getPreviousExpression():13:13 -> e
-    82:101:void edit(com.omarkarimli.calculator.domain.editor.EditAction):112 -> e
-    82:101:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    102:105:void edit(com.omarkarimli.calculator.domain.editor.EditAction):109:109 -> e
-    102:105:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    106:109:void edit(com.omarkarimli.calculator.domain.editor.EditAction):114:114 -> e
-    106:109:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    110:115:void edit(com.omarkarimli.calculator.domain.editor.EditAction):227:227 -> e
-    110:115:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    116:121:void edit(com.omarkarimli.calculator.domain.editor.EditAction):229:229 -> e
-    116:121:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    122:123:void edit(com.omarkarimli.calculator.domain.editor.EditAction):230:230 -> e
-    122:123:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    124:125:java.util.List com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAtoms():12:12 -> e
-    124:125:void edit(com.omarkarimli.calculator.domain.editor.EditAction):230 -> e
+    35:38:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    39:47:void edit(com.omarkarimli.calculator.domain.editor.EditAction):107:107 -> f
+    39:47:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    48:49:java.util.List com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAtoms():12:12 -> f
+    48:49:void edit(com.omarkarimli.calculator.domain.editor.EditAction):107 -> f
+    48:49:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    50:51:void edit(com.omarkarimli.calculator.domain.editor.EditAction):108:108 -> f
+    50:51:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    52:55:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> f
+    52:55:void edit(com.omarkarimli.calculator.domain.editor.EditAction):108 -> f
+    52:55:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    56:58:void edit(com.omarkarimli.calculator.domain.editor.EditAction):110:110 -> f
+    56:58:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    59:71:java.util.List com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.invoke(java.util.List,com.omarkarimli.calculator.domain.editor.EditAction):52:52 -> f
+    59:71:void edit(com.omarkarimli.calculator.domain.editor.EditAction):110 -> f
+    59:71:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    72:75:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.isResultShown():16:16 -> f
+    72:75:void edit(com.omarkarimli.calculator.domain.editor.EditAction):112 -> f
+    72:75:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    76:81:void edit(com.omarkarimli.calculator.domain.editor.EditAction):112:112 -> f
+    76:81:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    82:101:java.lang.String com.omarkarimli.calculator.presentation.calculator.CalculatorState.getPreviousExpression():13:13 -> f
+    82:101:void edit(com.omarkarimli.calculator.domain.editor.EditAction):112 -> f
+    82:101:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    102:105:void edit(com.omarkarimli.calculator.domain.editor.EditAction):109:109 -> f
+    102:105:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    106:109:void edit(com.omarkarimli.calculator.domain.editor.EditAction):114:114 -> f
+    106:109:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    110:115:void edit(com.omarkarimli.calculator.domain.editor.EditAction):245:245 -> f
+    110:115:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    116:121:void edit(com.omarkarimli.calculator.domain.editor.EditAction):247:247 -> f
+    116:121:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    122:123:void edit(com.omarkarimli.calculator.domain.editor.EditAction):248:248 -> f
+    122:123:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    124:125:java.util.List com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAtoms():12:12 -> f
+    124:125:void edit(com.omarkarimli.calculator.domain.editor.EditAction):248 -> f
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
-    124:125:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    126:131:void edit(com.omarkarimli.calculator.domain.editor.EditAction):230:230 -> e
-    126:131:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    132:133:java.lang.String com.omarkarimli.calculator.presentation.calculator.CalculatorState.getPreviousExpression():13:13 -> e
-    132:133:void edit(com.omarkarimli.calculator.domain.editor.EditAction):231 -> e
-    132:133:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    134:136:void edit(com.omarkarimli.calculator.domain.editor.EditAction):231:231 -> e
-    134:136:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    137:138:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.isResultShown():16:16 -> e
-    137:138:void edit(com.omarkarimli.calculator.domain.editor.EditAction):232 -> e
-    137:138:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    139:145:void edit(com.omarkarimli.calculator.domain.editor.EditAction):232:232 -> e
-    139:145:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    146:147:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.getScientificExpanded():19:19 -> e
-    146:147:void edit(com.omarkarimli.calculator.domain.editor.EditAction):233 -> e
-    146:147:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    148:155:void edit(com.omarkarimli.calculator.domain.editor.EditAction):233:233 -> e
-    148:155:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> e
-    156:157:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87:87 -> e
-    158:162:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> e
-    158:162:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    163:166:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87:87 -> e
-    167:172:void evaluate():118:118 -> e
-    167:172:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    173:174:java.util.List com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAtoms():12:12 -> e
-    173:174:void evaluate():119 -> e
+    124:125:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    126:131:void edit(com.omarkarimli.calculator.domain.editor.EditAction):248:248 -> f
+    126:131:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    132:133:java.lang.String com.omarkarimli.calculator.presentation.calculator.CalculatorState.getPreviousExpression():13:13 -> f
+    132:133:void edit(com.omarkarimli.calculator.domain.editor.EditAction):249 -> f
+    132:133:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    134:136:void edit(com.omarkarimli.calculator.domain.editor.EditAction):249:249 -> f
+    134:136:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    137:138:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.isResultShown():16:16 -> f
+    137:138:void edit(com.omarkarimli.calculator.domain.editor.EditAction):250 -> f
+    137:138:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    139:145:void edit(com.omarkarimli.calculator.domain.editor.EditAction):250:250 -> f
+    139:145:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    146:147:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.getScientificExpanded():19:19 -> f
+    146:147:void edit(com.omarkarimli.calculator.domain.editor.EditAction):251 -> f
+    146:147:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    148:155:void edit(com.omarkarimli.calculator.domain.editor.EditAction):251:251 -> f
+    148:155:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):86 -> f
+    156:157:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87:87 -> f
+    158:163:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> f
+    158:163:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> f
+    164:167:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87:87 -> f
+    168:169:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):88:88 -> f
+    170:176:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> f
+    170:176:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):88 -> f
+    177:186:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):88:88 -> f
+    187:190:kotlinx.coroutines.Job kotlinx.coroutines.BuildersKt.launch$default(kotlinx.coroutines.CoroutineScope,kotlin.coroutines.CoroutineContext,kotlinx.coroutines.CoroutineStart,kotlin.jvm.functions.Function2,int,java.lang.Object):1:1 -> f
+    187:190:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):88 -> f
+    191:192:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):91:91 -> f
+    193:199:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> f
+    193:199:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):91 -> f
+    200:203:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):219:219 -> f
+    204:206:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):220:220 -> f
+    207:228:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.getScientificExpanded():19:19 -> f
+    207:228:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):91 -> f
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
-    173:174:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    175:180:void evaluate():119:119 -> e
-    175:180:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    181:184:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.isResultShown():16:16 -> e
-    181:184:void evaluate():119 -> e
-    181:184:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    185:188:void evaluate():120:120 -> e
-    185:188:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    189:190:com.omarkarimli.calculator.domain.model.AngleMode com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAngleMode():17:17 -> e
-    189:190:void evaluate():121 -> e
-    189:190:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    191:196:void evaluate():121:121 -> e
-    191:196:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    197:200:void evaluate():122:122 -> e
-    197:200:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    201:204:void evaluate():237:237 -> e
-    201:204:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    205:209:void evaluate():238:238 -> e
-    205:209:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    210:212:void evaluate():125:125 -> e
-    210:212:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    213:214:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.Evaluation$Value.getText():15:15 -> e
-    213:214:void evaluate():125 -> e
+    229:232:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):91:91 -> f
+    233:238:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):221:221 -> f
+    239:244:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):223:223 -> f
+    245:246:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):224:224 -> f
+    247:248:java.util.List com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAtoms():12:12 -> f
+    247:248:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):224 -> f
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
-    213:214:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    215:239:void evaluate():125:125 -> e
-    215:239:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    240:243:void evaluate():124:124 -> e
-    240:243:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    244:249:void evaluate():239:239 -> e
-    244:249:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    250:255:void evaluate():241:241 -> e
-    250:255:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    256:257:void evaluate():242:242 -> e
-    256:257:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    258:259:java.util.List com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAtoms():12:12 -> e
-    258:259:void evaluate():242 -> e
+    249:254:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):224:224 -> f
+    255:256:java.lang.String com.omarkarimli.calculator.presentation.calculator.CalculatorState.getPreviousExpression():13:13 -> f
+    255:256:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):225 -> f
+    257:259:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):225:225 -> f
+    260:261:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.isResultShown():16:16 -> f
+    260:261:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):226 -> f
+    262:268:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):226:226 -> f
+    269:270:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.getScientificExpanded():19:19 -> f
+    269:270:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):227 -> f
+    271:278:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):227:227 -> f
+    279:284:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92:92 -> f
+    285:286:com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation com.omarkarimli.calculator.presentation.calculator.CalculatorIntent$Memory.getOperation():32:32 -> f
+    285:286:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> f
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
-    258:259:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    260:265:void evaluate():242:242 -> e
-    260:265:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    266:267:java.lang.String com.omarkarimli.calculator.presentation.calculator.CalculatorState.getPreviousExpression():13:13 -> e
-    266:267:void evaluate():243 -> e
-    266:267:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    268:270:void evaluate():243:243 -> e
-    268:270:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    271:272:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.isResultShown():16:16 -> e
-    271:272:void evaluate():244 -> e
-    271:272:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    273:279:void evaluate():244:244 -> e
-    273:279:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    280:281:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.getScientificExpanded():19:19 -> e
-    280:281:void evaluate():245 -> e
-    280:281:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    282:288:void evaluate():245:245 -> e
-    282:288:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    289:301:void evaluate():132:132 -> e
-    289:301:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    302:308:kotlinx.coroutines.Job kotlinx.coroutines.BuildersKt.launch$default(kotlinx.coroutines.CoroutineScope,kotlin.coroutines.CoroutineContext,kotlinx.coroutines.CoroutineStart,kotlin.jvm.functions.Function2,int,java.lang.Object):1:1 -> e
-    302:308:void evaluate():132 -> e
-    302:308:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    309:312:void evaluate():134:134 -> e
-    309:312:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    313:316:void evaluate():249:249 -> e
-    313:316:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    317:319:void evaluate():250:250 -> e
-    317:319:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    320:322:void evaluate():134:134 -> e
-    320:322:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    323:341:com.omarkarimli.calculator.domain.model.CalculationError com.omarkarimli.calculator.domain.usecase.calculator.Evaluation$Error.getError():16:16 -> e
-    323:341:void evaluate():134 -> e
+    287:290:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):159:159 -> f
+    287:290:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> f
+    291:296:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):160:160 -> f
+    291:296:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> f
+    297:300:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.isResultShown():16:16 -> f
+    297:300:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):160 -> f
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
-    323:341:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    342:345:void evaluate():134:134 -> e
-    342:345:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    346:351:void evaluate():251:251 -> e
-    346:351:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    352:357:void evaluate():253:253 -> e
-    352:357:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    358:359:void evaluate():254:254 -> e
-    358:359:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    360:361:java.util.List com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAtoms():12:12 -> e
-    360:361:void evaluate():254 -> e
+    297:300:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> f
+    301:306:java.lang.Double currentValue():148:148 -> f
+    301:306:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):160 -> f
+    301:306:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> f
+    307:308:java.util.List com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAtoms():12:12 -> f
+    307:308:java.lang.Double currentValue():149 -> f
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
-    360:361:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    362:367:void evaluate():254:254 -> e
-    362:367:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    368:369:java.lang.String com.omarkarimli.calculator.presentation.calculator.CalculatorState.getPreviousExpression():13:13 -> e
-    368:369:void evaluate():255 -> e
-    368:369:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    370:372:void evaluate():255:255 -> e
-    370:372:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    373:374:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.isResultShown():16:16 -> e
-    373:374:void evaluate():256 -> e
-    373:374:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    375:381:void evaluate():256:256 -> e
-    375:381:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    382:383:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.getScientificExpanded():19:19 -> e
-    382:383:void evaluate():257 -> e
-    382:383:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    384:391:void evaluate():257:257 -> e
-    384:391:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    392:397:void evaluate():121:121 -> e
-    392:397:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):87 -> e
-    398:399:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):88:88 -> e
-    400:405:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> e
-    400:405:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):88 -> e
-    406:415:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):88:88 -> e
-    416:419:kotlinx.coroutines.Job kotlinx.coroutines.BuildersKt.launch$default(kotlinx.coroutines.CoroutineScope,kotlin.coroutines.CoroutineContext,kotlinx.coroutines.CoroutineStart,kotlin.jvm.functions.Function2,int,java.lang.Object):1:1 -> e
-    416:419:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):88 -> e
-    420:421:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):91:91 -> e
-    422:428:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> e
-    422:428:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):91 -> e
-    429:432:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):201:201 -> e
-    433:435:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):202:202 -> e
-    436:455:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.getScientificExpanded():19:19 -> e
-    436:455:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):91 -> e
+    307:308:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):160 -> f
+    307:308:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> f
+    309:314:java.lang.Double currentValue():149:149 -> f
+    309:314:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):160 -> f
+    309:314:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> f
+    315:318:java.lang.Double currentValue():150:150 -> f
+    315:318:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):160 -> f
+    315:318:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> f
+    319:320:com.omarkarimli.calculator.domain.model.AngleMode com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAngleMode():17:17 -> f
+    319:320:java.lang.Double currentValue():150 -> f
+    319:320:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):160 -> f
+    319:320:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> f
+    321:338:java.lang.Double currentValue():150:150 -> f
+    321:338:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):160 -> f
+    321:338:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> f
+    339:340:double com.omarkarimli.calculator.domain.usecase.calculator.Evaluation$Value.getNumber():15:15 -> f
+    339:340:java.lang.Double currentValue():150 -> f
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
-    456:459:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):91:91 -> e
-    460:465:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):203:203 -> e
-    466:471:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):205:205 -> e
-    472:473:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):206:206 -> e
-    474:475:java.util.List com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAtoms():12:12 -> e
-    474:475:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):206 -> e
+    339:340:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):160 -> f
+    339:340:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> f
+    341:345:java.lang.Double currentValue():150:150 -> f
+    341:345:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):160 -> f
+    341:345:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> f
+    346:351:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):161:161 -> f
+    346:351:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> f
+    352:353:java.util.List com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAtoms():12:12 -> f
+    352:353:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):161 -> f
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
-    476:481:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):206:206 -> e
-    482:483:java.lang.String com.omarkarimli.calculator.presentation.calculator.CalculatorState.getPreviousExpression():13:13 -> e
-    482:483:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):207 -> e
-    484:486:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):207:207 -> e
-    487:488:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.isResultShown():16:16 -> e
-    487:488:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):208 -> e
-    489:495:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):208:208 -> e
-    496:497:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.getScientificExpanded():19:19 -> e
-    496:497:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):209 -> e
-    498:505:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):209:209 -> e
-    506:511:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92:92 -> e
-    512:513:com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation com.omarkarimli.calculator.presentation.calculator.CalculatorIntent$Memory.getOperation():32:32 -> e
-    512:513:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> e
+    352:353:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> f
+    354:361:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):161:161 -> f
+    354:361:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> f
+    362:367:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):163:163 -> f
+    362:367:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> f
+    368:376:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):165:165 -> f
+    368:376:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> f
+    377:380:kotlinx.coroutines.Job kotlinx.coroutines.BuildersKt.launch$default(kotlinx.coroutines.CoroutineScope,kotlin.coroutines.CoroutineContext,kotlinx.coroutines.CoroutineStart,kotlin.jvm.functions.Function2,int,java.lang.Object):1:1 -> f
+    377:380:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):165 -> f
+    377:380:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> f
+    381:382:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):93:93 -> f
+    383:388:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> f
+    383:388:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):93 -> f
+    389:397:void recall():172:172 -> f
+    389:397:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):93 -> f
+    398:401:kotlinx.coroutines.Job kotlinx.coroutines.BuildersKt.launch$default(kotlinx.coroutines.CoroutineScope,kotlin.coroutines.CoroutineContext,kotlinx.coroutines.CoroutineStart,kotlin.jvm.functions.Function2,int,java.lang.Object):1:1 -> f
+    398:401:void recall():172 -> f
+    398:401:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):93 -> f
+    402:405:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):94:94 -> f
+    406:409:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):231:231 -> f
+    410:412:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):232:232 -> f
+    413:415:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):96:96 -> f
+    416:417:java.lang.String com.omarkarimli.calculator.presentation.calculator.CalculatorIntent$LoadExpression.getExpression():34:34 -> f
+    416:417:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):96 -> f
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
-    514:517:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):146:146 -> e
-    514:517:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> e
-    518:523:java.lang.Double currentValue():140:140 -> e
-    518:523:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):146 -> e
-    518:523:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> e
-    524:525:java.util.List com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAtoms():12:12 -> e
-    524:525:java.lang.Double currentValue():141 -> e
+    418:441:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):96:96 -> f
+    442:445:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):95:95 -> f
+    446:449:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):100:100 -> f
+    450:455:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):233:233 -> f
+    456:461:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):235:235 -> f
+    462:463:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):236:236 -> f
+    464:465:java.util.List com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAtoms():12:12 -> f
+    464:465:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):236 -> f
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
-    524:525:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):146 -> e
-    524:525:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> e
-    526:531:java.lang.Double currentValue():141:141 -> e
-    526:531:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):146 -> e
-    526:531:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> e
-    532:535:java.lang.Double currentValue():142:142 -> e
-    532:535:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):146 -> e
-    532:535:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> e
-    536:537:com.omarkarimli.calculator.domain.model.AngleMode com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAngleMode():17:17 -> e
-    536:537:java.lang.Double currentValue():142 -> e
-    536:537:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):146 -> e
-    536:537:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> e
-    538:553:java.lang.Double currentValue():142:142 -> e
-    538:553:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):146 -> e
-    538:553:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> e
-    554:555:double com.omarkarimli.calculator.domain.usecase.calculator.Evaluation$Value.getNumber():15:15 -> e
-    554:555:java.lang.Double currentValue():142 -> e
-      # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
-    554:555:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):146 -> e
-    554:555:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> e
-    556:561:java.lang.Double currentValue():142:142 -> e
-    556:561:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):146 -> e
-    556:561:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> e
-    562:570:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):147:147 -> e
-    562:570:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> e
-    571:574:kotlinx.coroutines.Job kotlinx.coroutines.BuildersKt.launch$default(kotlinx.coroutines.CoroutineScope,kotlin.coroutines.CoroutineContext,kotlinx.coroutines.CoroutineStart,kotlin.jvm.functions.Function2,int,java.lang.Object):1:1 -> e
-    571:574:void memory(com.omarkarimli.calculator.domain.usecase.memory.MemoryOperation):147 -> e
-    571:574:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):92 -> e
-    575:576:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):93:93 -> e
-    577:582:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> e
-    577:582:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):93 -> e
-    583:591:void recall():154:154 -> e
-    583:591:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):93 -> e
-    592:595:kotlinx.coroutines.Job kotlinx.coroutines.BuildersKt.launch$default(kotlinx.coroutines.CoroutineScope,kotlin.coroutines.CoroutineContext,kotlinx.coroutines.CoroutineStart,kotlin.jvm.functions.Function2,int,java.lang.Object):1:1 -> e
-    592:595:void recall():154 -> e
-    592:595:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):93 -> e
-    596:599:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):94:94 -> e
-    600:603:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):213:213 -> e
-    604:606:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):214:214 -> e
-    607:609:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):96:96 -> e
-    610:611:java.lang.String com.omarkarimli.calculator.presentation.calculator.CalculatorIntent$LoadExpression.getExpression():34:34 -> e
-    610:611:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):96 -> e
-      # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
-    612:635:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):96:96 -> e
-    636:639:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):95:95 -> e
-    640:643:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):100:100 -> e
-    644:649:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):215:215 -> e
-    650:655:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):217:217 -> e
-    656:657:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):218:218 -> e
-    658:659:java.util.List com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAtoms():12:12 -> e
-    658:659:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):218 -> e
-      # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
-    660:665:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):218:218 -> e
-    666:667:java.lang.String com.omarkarimli.calculator.presentation.calculator.CalculatorState.getPreviousExpression():13:13 -> e
-    666:667:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):219 -> e
-    668:670:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):219:219 -> e
-    671:672:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.isResultShown():16:16 -> e
-    671:672:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):220 -> e
-    673:679:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):220:220 -> e
-    680:681:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.getScientificExpanded():19:19 -> e
-    680:681:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):221 -> e
-    682:689:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):221:221 -> e
-    690:693:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):85:85 -> e
-    1:6:boolean startsNewOperand(com.omarkarimli.calculator.domain.editor.EditAction):182:182 -> f
+    466:471:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):236:236 -> f
+    472:473:java.lang.String com.omarkarimli.calculator.presentation.calculator.CalculatorState.getPreviousExpression():13:13 -> f
+    472:473:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):237 -> f
+    474:476:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):237:237 -> f
+    477:478:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.isResultShown():16:16 -> f
+    477:478:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):238 -> f
+    479:485:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):238:238 -> f
+    486:487:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.getScientificExpanded():19:19 -> f
+    486:487:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):239 -> f
+    488:495:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):239:239 -> f
+    496:499:void onIntent(com.omarkarimli.calculator.presentation.calculator.CalculatorIntent):85:85 -> f
+    1:6:boolean startsNewOperand(com.omarkarimli.calculator.domain.editor.EditAction):200:200 -> g
       # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljb0;)Z"}
-    7:12:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> f
-    7:12:boolean startsNewOperand(com.omarkarimli.calculator.domain.editor.EditAction):182 -> f
-    13:20:boolean startsNewOperand(com.omarkarimli.calculator.domain.editor.EditAction):182:182 -> f
-    21:26:boolean startsNewOperand(com.omarkarimli.calculator.domain.editor.EditAction):183:183 -> f
-    27:32:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> f
-    27:32:boolean startsNewOperand(com.omarkarimli.calculator.domain.editor.EditAction):183 -> f
-    33:34:boolean startsNewOperand(com.omarkarimli.calculator.domain.editor.EditAction):183:183 -> f
-    35:40:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> f
-    35:40:boolean startsNewOperand(com.omarkarimli.calculator.domain.editor.EditAction):183 -> f
-    41:42:boolean startsNewOperand(com.omarkarimli.calculator.domain.editor.EditAction):184:184 -> f
-    43:48:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> f
-    43:48:boolean startsNewOperand(com.omarkarimli.calculator.domain.editor.EditAction):184 -> f
-    49:50:boolean startsNewOperand(com.omarkarimli.calculator.domain.editor.EditAction):184:184 -> f
-    51:60:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> f
-    51:60:boolean startsNewOperand(com.omarkarimli.calculator.domain.editor.EditAction):184 -> f
-    1:17:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.isResultShown():16:16 -> g
-    1:17:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):170 -> g
+    7:12:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> g
+    7:12:boolean startsNewOperand(com.omarkarimli.calculator.domain.editor.EditAction):200 -> g
+    13:20:boolean startsNewOperand(com.omarkarimli.calculator.domain.editor.EditAction):200:200 -> g
+    21:26:boolean startsNewOperand(com.omarkarimli.calculator.domain.editor.EditAction):201:201 -> g
+    27:32:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> g
+    27:32:boolean startsNewOperand(com.omarkarimli.calculator.domain.editor.EditAction):201 -> g
+    33:34:boolean startsNewOperand(com.omarkarimli.calculator.domain.editor.EditAction):201:201 -> g
+    35:40:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> g
+    35:40:boolean startsNewOperand(com.omarkarimli.calculator.domain.editor.EditAction):201 -> g
+    41:42:boolean startsNewOperand(com.omarkarimli.calculator.domain.editor.EditAction):202:202 -> g
+    43:48:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> g
+    43:48:boolean startsNewOperand(com.omarkarimli.calculator.domain.editor.EditAction):202 -> g
+    49:50:boolean startsNewOperand(com.omarkarimli.calculator.domain.editor.EditAction):202:202 -> g
+    51:60:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> g
+    51:60:boolean startsNewOperand(com.omarkarimli.calculator.domain.editor.EditAction):202 -> g
+    1:17:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.isResultShown():16:16 -> h
+    1:17:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):188 -> h
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
       # {"id":"com.android.tools.r8.residualsignature","signature":"(Lxo;)Lxo;"}
-    18:23:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):170:170 -> g
-    24:25:java.util.List com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAtoms():12:12 -> g
-    24:25:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):170 -> g
-    26:27:com.omarkarimli.calculator.domain.model.AngleMode com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAngleMode():17:17 -> g
-    26:27:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):170 -> g
-    28:34:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):170:170 -> g
-    35:41:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.invoke(java.util.List,com.omarkarimli.calculator.domain.model.AngleMode,int):38:38 -> g
-    35:41:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):170 -> g
-    42:59:boolean com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.isPlainNumber(java.util.List):44:44 -> g
-    42:59:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.invoke(java.util.List,com.omarkarimli.calculator.domain.model.AngleMode,int):38 -> g
-    42:59:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):170 -> g
-    60:65:boolean com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.isPlainNumber(java.util.List):45:45 -> g
-    60:65:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.invoke(java.util.List,com.omarkarimli.calculator.domain.model.AngleMode,int):38 -> g
-    60:65:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):170 -> g
-    66:71:boolean com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.isPlainNumber(java.util.List):83:83 -> g
-    66:71:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.invoke(java.util.List,com.omarkarimli.calculator.domain.model.AngleMode,int):38 -> g
-    66:71:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):170 -> g
-    72:87:boolean com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.isPlainNumber(java.util.List):84:84 -> g
-    72:87:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.invoke(java.util.List,com.omarkarimli.calculator.domain.model.AngleMode,int):38 -> g
-    72:87:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):170 -> g
-    88:107:boolean com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.isPlainNumber(java.util.List):45:45 -> g
-    88:107:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.invoke(java.util.List,com.omarkarimli.calculator.domain.model.AngleMode,int):38 -> g
-    88:107:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):170 -> g
-    108:113:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> g
-    108:113:boolean com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.isPlainNumber(java.util.List):45 -> g
-    108:113:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.invoke(java.util.List,com.omarkarimli.calculator.domain.model.AngleMode,int):38 -> g
-    108:113:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):170 -> g
-    114:132:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.invoke(java.util.List,com.omarkarimli.calculator.domain.model.AngleMode,int):39:39 -> g
-    114:132:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):170 -> g
-    133:142:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.invoke(java.util.List,com.omarkarimli.calculator.domain.model.AngleMode,int):40:40 -> g
-    133:142:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):170 -> g
-    143:156:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.Evaluation$Value.getText():15:15 -> g
-    143:156:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.invoke(java.util.List,com.omarkarimli.calculator.domain.model.AngleMode,int):40 -> g
+    18:23:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):188:188 -> h
+    24:25:java.util.List com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAtoms():12:12 -> h
+    24:25:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):188 -> h
+    26:27:com.omarkarimli.calculator.domain.model.AngleMode com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAngleMode():17:17 -> h
+    26:27:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):188 -> h
+    28:34:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):188:188 -> h
+    35:41:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.invoke(java.util.List,com.omarkarimli.calculator.domain.model.AngleMode,int):38:38 -> h
+    35:41:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):188 -> h
+    42:59:boolean com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.isPlainNumber(java.util.List):44:44 -> h
+    42:59:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.invoke(java.util.List,com.omarkarimli.calculator.domain.model.AngleMode,int):38 -> h
+    42:59:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):188 -> h
+    60:65:boolean com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.isPlainNumber(java.util.List):45:45 -> h
+    60:65:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.invoke(java.util.List,com.omarkarimli.calculator.domain.model.AngleMode,int):38 -> h
+    60:65:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):188 -> h
+    66:71:boolean com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.isPlainNumber(java.util.List):83:83 -> h
+    66:71:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.invoke(java.util.List,com.omarkarimli.calculator.domain.model.AngleMode,int):38 -> h
+    66:71:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):188 -> h
+    72:87:boolean com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.isPlainNumber(java.util.List):84:84 -> h
+    72:87:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.invoke(java.util.List,com.omarkarimli.calculator.domain.model.AngleMode,int):38 -> h
+    72:87:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):188 -> h
+    88:107:boolean com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.isPlainNumber(java.util.List):45:45 -> h
+    88:107:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.invoke(java.util.List,com.omarkarimli.calculator.domain.model.AngleMode,int):38 -> h
+    88:107:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):188 -> h
+    108:113:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> h
+    108:113:boolean com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.isPlainNumber(java.util.List):45 -> h
+    108:113:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.invoke(java.util.List,com.omarkarimli.calculator.domain.model.AngleMode,int):38 -> h
+    108:113:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):188 -> h
+    114:132:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.invoke(java.util.List,com.omarkarimli.calculator.domain.model.AngleMode,int):39:39 -> h
+    114:132:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):188 -> h
+    133:142:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.invoke(java.util.List,com.omarkarimli.calculator.domain.model.AngleMode,int):40:40 -> h
+    133:142:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):188 -> h
+    143:156:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.Evaluation$Value.getText():15:15 -> h
+    143:156:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.PreviewResultUseCase.invoke(java.util.List,com.omarkarimli.calculator.domain.model.AngleMode,int):40 -> h
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
-    143:156:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):170 -> g
-    157:161:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):170:170 -> g
+    143:156:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):188 -> h
+    157:161:com.omarkarimli.calculator.presentation.calculator.CalculatorState withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorState):188:188 -> h
 com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$1$1 -> zo:
 # {"id":"sourceFile","fileName":"CalculatorViewModel.kt"}
     byte CalculatorViewModel$1$1.$r8$classId -> f
@@ -262714,13 +262689,13 @@ com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$1$1 -> zo
     16:17:kotlinx.coroutines.flow.MutableStateFlow com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel.access$get_state$p(com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel):36:36 -> m
     16:17:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$2$1.emit(java.lang.Double,kotlin.coroutines.Continuation):80 -> m
     16:17:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$2$1.emit(java.lang.Object,kotlin.coroutines.Continuation):80 -> m
-    18:21:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$2$1.emit(java.lang.Double,kotlin.coroutines.Continuation):200:200 -> m
+    18:21:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$2$1.emit(java.lang.Double,kotlin.coroutines.Continuation):218:218 -> m
     18:21:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$2$1.emit(java.lang.Object,kotlin.coroutines.Continuation):80 -> m
-    22:42:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$2$1.emit(java.lang.Double,kotlin.coroutines.Continuation):201:201 -> m
+    22:42:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$2$1.emit(java.lang.Double,kotlin.coroutines.Continuation):219:219 -> m
     22:42:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$2$1.emit(java.lang.Object,kotlin.coroutines.Continuation):80 -> m
     43:46:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$2$1.emit(java.lang.Double,kotlin.coroutines.Continuation):80:80 -> m
     43:46:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$2$1.emit(java.lang.Object,kotlin.coroutines.Continuation):80 -> m
-    47:53:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$2$1.emit(java.lang.Double,kotlin.coroutines.Continuation):202:202 -> m
+    47:53:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$2$1.emit(java.lang.Double,kotlin.coroutines.Continuation):220:220 -> m
     47:53:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$2$1.emit(java.lang.Object,kotlin.coroutines.Continuation):80 -> m
     54:57:java.lang.Object emit(java.lang.Object,kotlin.coroutines.Continuation):68:68 -> m
     58:59:int com.omarkarimli.calculator.domain.model.UserPreferences.getDecimalPrecision():22:22 -> m
@@ -262733,9 +262708,9 @@ com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$1$1 -> zo
     62:63:kotlinx.coroutines.flow.MutableStateFlow com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel.access$get_state$p(com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel):36:36 -> m
     62:63:java.lang.Object emit(com.omarkarimli.calculator.domain.model.UserPreferences,kotlin.coroutines.Continuation):70 -> m
     62:63:java.lang.Object emit(java.lang.Object,kotlin.coroutines.Continuation):68 -> m
-    64:67:java.lang.Object emit(com.omarkarimli.calculator.domain.model.UserPreferences,kotlin.coroutines.Continuation):200:200 -> m
+    64:67:java.lang.Object emit(com.omarkarimli.calculator.domain.model.UserPreferences,kotlin.coroutines.Continuation):218:218 -> m
     64:67:java.lang.Object emit(java.lang.Object,kotlin.coroutines.Continuation):68 -> m
-    68:70:java.lang.Object emit(com.omarkarimli.calculator.domain.model.UserPreferences,kotlin.coroutines.Continuation):201:201 -> m
+    68:70:java.lang.Object emit(com.omarkarimli.calculator.domain.model.UserPreferences,kotlin.coroutines.Continuation):219:219 -> m
     68:70:java.lang.Object emit(java.lang.Object,kotlin.coroutines.Continuation):68 -> m
     71:72:com.omarkarimli.calculator.domain.model.AngleMode com.omarkarimli.calculator.domain.model.UserPreferences.getAngleMode():23:23 -> m
     71:72:java.lang.Object emit(com.omarkarimli.calculator.domain.model.UserPreferences,kotlin.coroutines.Continuation):72 -> m
@@ -262751,7 +262726,7 @@ com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$1$1 -> zo
     90:93:com.omarkarimli.calculator.presentation.calculator.CalculatorState com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel.access$withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel,com.omarkarimli.calculator.presentation.calculator.CalculatorState):36:36 -> m
     90:93:java.lang.Object emit(com.omarkarimli.calculator.domain.model.UserPreferences,kotlin.coroutines.Continuation):75 -> m
     90:93:java.lang.Object emit(java.lang.Object,kotlin.coroutines.Continuation):68 -> m
-    94:100:java.lang.Object emit(com.omarkarimli.calculator.domain.model.UserPreferences,kotlin.coroutines.Continuation):202:202 -> m
+    94:100:java.lang.Object emit(com.omarkarimli.calculator.domain.model.UserPreferences,kotlin.coroutines.Continuation):220:220 -> m
     94:100:java.lang.Object emit(java.lang.Object,kotlin.coroutines.Continuation):68 -> m
 com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$onIntent$1 -> ap:
 # {"id":"sourceFile","fileName":"CalculatorViewModel.kt"}
@@ -262771,122 +262746,122 @@ com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$onIntent$
     6:14:kotlin.coroutines.Continuation com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.create(java.lang.Object,kotlin.coroutines.Continuation):0:0 -> p
       # {"id":"com.android.tools.r8.residualsignature","signature":"(Lky;Ljava/lang/Object;)Lky;"}
     15:24:kotlin.coroutines.Continuation create(java.lang.Object,kotlin.coroutines.Continuation):0:0 -> p
-    18:38:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):154:154 -> r
+    18:38:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):172:172 -> r
     39:40:com.omarkarimli.calculator.domain.usecase.memory.RecallMemoryUseCase com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel.access$getRecallMemory$p(com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel):36:36 -> r
-    39:40:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):155 -> r
-    41:42:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):155:155 -> r
+    39:40:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):173 -> r
+    41:42:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):173:173 -> r
     43:44:java.lang.Object com.omarkarimli.calculator.domain.usecase.memory.RecallMemoryUseCase.invoke(kotlin.coroutines.Continuation):15:15 -> r
-    43:44:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):155 -> r
+    43:44:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):173 -> r
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
     45:46:kotlinx.coroutines.flow.Flow com.omarkarimli.calculator.data.preferences.MemoryRepositoryImpl.getMemory():72:72 -> r
     45:46:java.lang.Object com.omarkarimli.calculator.data.preferences.MemoryRepositoryImpl.current(kotlin.coroutines.Continuation):74 -> r
     45:46:java.lang.Object com.omarkarimli.calculator.domain.usecase.memory.RecallMemoryUseCase.invoke(kotlin.coroutines.Continuation):15 -> r
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(2)"]}
-    45:46:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):155 -> r
+    45:46:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):173 -> r
     47:52:java.lang.Object kotlinx.coroutines.flow.FlowKt.first(kotlinx.coroutines.flow.Flow,kotlin.coroutines.Continuation):1:1 -> r
     47:52:java.lang.Object com.omarkarimli.calculator.data.preferences.MemoryRepositoryImpl.current(kotlin.coroutines.Continuation):74 -> r
     47:52:java.lang.Object com.omarkarimli.calculator.domain.usecase.memory.RecallMemoryUseCase.invoke(kotlin.coroutines.Continuation):15 -> r
-    47:52:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):155 -> r
-    53:60:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):155:155 -> r
+    47:52:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):173 -> r
+    53:60:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):173:173 -> r
     61:64:com.omarkarimli.calculator.domain.usecase.calculator.FormatNumberUseCase com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel.access$getFormatNumber$p(com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel):36:36 -> r
-    61:64:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):156 -> r
+    61:64:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):174 -> r
     65:66:int com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel.access$getPrecision$p(com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel):36:36 -> r
-    65:66:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):156 -> r
+    65:66:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):174 -> r
     67:70:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.FormatNumberUseCase.invoke(double,int):79:79 -> r
-    67:70:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):156 -> r
+    67:70:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):174 -> r
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
     71:77:java.lang.String com.omarkarimli.calculator.domain.usecase.calculator.FormatNumberUseCase.invoke(double,int):79:79 -> r
-    71:77:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):156 -> r
+    71:77:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):174 -> r
     78:79:kotlinx.coroutines.flow.MutableStateFlow com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel.access$get_state$p(com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel):36:36 -> r
-    78:79:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):199 -> r
-    80:83:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):201:201 -> r
-    84:86:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):202:202 -> r
+    78:79:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):217 -> r
+    80:83:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):219:219 -> r
+    84:86:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):220:220 -> r
     87:90:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.isResultShown():16:16 -> r
-    87:90:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):158 -> r
+    87:90:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):176 -> r
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
-    91:93:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):158:158 -> r
+    91:93:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):176:176 -> r
     94:95:java.util.List com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAtoms():12:12 -> r
-    94:95:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):158 -> r
+    94:95:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):176 -> r
     96:97:com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel.access$getEditExpression$p(com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel):36:36 -> r
-    96:97:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):160 -> r
+    96:97:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):178 -> r
     98:101:java.util.List com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.numberAtoms(java.lang.String,java.util.List):0:0 -> r
-    98:101:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):160 -> r
+    98:101:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):178 -> r
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
     102:107:boolean kotlin.text.StringsKt__StringsJVMKt.startsWith(java.lang.String,java.lang.String,boolean):449:449 -> r
     102:107:boolean kotlin.text.StringsKt__StringsJVMKt.startsWith$default(java.lang.String,java.lang.String,boolean,int,java.lang.Object):447 -> r
     102:107:java.util.List com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.numberAtoms(java.lang.String,java.util.List):59 -> r
-    102:107:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):160 -> r
+    102:107:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):178 -> r
     108:113:java.util.List com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.numberAtoms(java.lang.String,java.util.List):60:60 -> r
-    108:113:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):160 -> r
+    108:113:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):178 -> r
     114:122:java.util.List com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.numberAtoms(java.lang.String,java.util.List):62:62 -> r
-    114:122:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):160 -> r
+    114:122:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):178 -> r
     123:132:java.util.List com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.numberAtoms(java.lang.String,java.util.List):63:63 -> r
-    123:132:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):160 -> r
+    123:132:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):178 -> r
     133:138:java.util.List com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.numberAtoms(java.lang.String,java.util.List):64:64 -> r
-    133:138:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):160 -> r
+    133:138:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):178 -> r
     139:144:boolean com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.endsWithValue(java.util.List):71:71 -> r
     139:144:java.util.List com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.numberAtoms(java.lang.String,java.util.List):64 -> r
-    139:144:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):160 -> r
+    139:144:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):178 -> r
     145:163:boolean com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.endsWithValue(java.util.List):72:72 -> r
     145:163:java.util.List com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.numberAtoms(java.lang.String,java.util.List):64 -> r
-    145:163:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):160 -> r
+    145:163:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):178 -> r
     164:169:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> r
     164:169:boolean com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.endsWithValue(java.util.List):72 -> r
     164:169:java.util.List com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.numberAtoms(java.lang.String,java.util.List):64 -> r
-    164:169:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):160 -> r
+    164:169:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):178 -> r
     170:171:boolean com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.endsWithValue(java.util.List):72:72 -> r
     170:171:java.util.List com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.numberAtoms(java.lang.String,java.util.List):64 -> r
-    170:171:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):160 -> r
+    170:171:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):178 -> r
     172:177:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> r
     172:177:boolean com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.endsWithValue(java.util.List):72 -> r
     172:177:java.util.List com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.numberAtoms(java.lang.String,java.util.List):64 -> r
-    172:177:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):160 -> r
+    172:177:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):178 -> r
     178:179:java.util.Set com.omarkarimli.calculator.domain.engine.Symbols.getCONSTANTS():29:29 -> r
     178:179:boolean com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.endsWithValue(java.util.List):73 -> r
     178:179:java.util.List com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.numberAtoms(java.lang.String,java.util.List):64 -> r
-    178:179:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):160 -> r
+    178:179:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):178 -> r
     180:185:boolean com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.endsWithValue(java.util.List):73:73 -> r
     180:185:java.util.List com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.numberAtoms(java.lang.String,java.util.List):64 -> r
-    180:185:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):160 -> r
+    180:185:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):178 -> r
     186:187:java.util.Set com.omarkarimli.calculator.domain.engine.Symbols.getPOSTFIX_OPERATORS():28:28 -> r
     186:187:boolean com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.endsWithValue(java.util.List):73 -> r
     186:187:java.util.List com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.numberAtoms(java.lang.String,java.util.List):64 -> r
-    186:187:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):160 -> r
+    186:187:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):178 -> r
     188:193:boolean com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.endsWithValue(java.util.List):73:73 -> r
     188:193:java.util.List com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.numberAtoms(java.lang.String,java.util.List):64 -> r
-    188:193:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):160 -> r
+    188:193:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):178 -> r
     194:199:java.util.List com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.numberAtoms(java.lang.String,java.util.List):65:65 -> r
-    194:199:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):160 -> r
+    194:199:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):178 -> r
     200:207:java.util.List com.omarkarimli.calculator.domain.usecase.calculator.EditExpressionUseCase.numberAtoms(java.lang.String,java.util.List):67:67 -> r
-    200:207:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):160 -> r
+    200:207:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):178 -> r
     208:213:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.isResultShown():16:16 -> r
-    208:213:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):162 -> r
+    208:213:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):180 -> r
     214:228:java.lang.String com.omarkarimli.calculator.presentation.calculator.CalculatorState.getPreviousExpression():13:13 -> r
-    214:228:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):162 -> r
-    229:232:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):159:159 -> r
+    214:228:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):180 -> r
+    229:232:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):177:177 -> r
     233:236:com.omarkarimli.calculator.presentation.calculator.CalculatorState com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel.access$withPreview(com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel,com.omarkarimli.calculator.presentation.calculator.CalculatorState):36:36 -> r
-    233:236:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):164 -> r
-    237:242:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):203:203 -> r
-    243:248:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):205:205 -> r
-    249:250:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):206:206 -> r
+    233:236:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):182 -> r
+    237:242:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):221:221 -> r
+    243:248:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):223:223 -> r
+    249:250:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):224:224 -> r
     251:252:java.util.List com.omarkarimli.calculator.presentation.calculator.CalculatorState.getAtoms():12:12 -> r
-    251:252:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):206 -> r
+    251:252:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):224 -> r
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
-    253:260:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):206:206 -> r
-    261:262:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):207:207 -> r
+    253:260:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):224:224 -> r
+    261:262:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):225:225 -> r
     263:264:java.lang.String com.omarkarimli.calculator.presentation.calculator.CalculatorState.getPreviousExpression():13:13 -> r
-    263:264:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):207 -> r
-    265:267:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):207:207 -> r
+    263:264:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):225 -> r
+    265:267:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):225:225 -> r
     268:269:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.isResultShown():16:16 -> r
-    268:269:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):208 -> r
+    268:269:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):226 -> r
     270:273:java.lang.Boolean kotlin.coroutines.jvm.internal.Boxing.boxBoolean(boolean):20:20 -> r
-    270:273:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):208 -> r
-    274:278:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):208:208 -> r
+    270:273:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):226 -> r
+    274:278:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):226:226 -> r
     279:280:boolean com.omarkarimli.calculator.presentation.calculator.CalculatorState.getScientificExpanded():19:19 -> r
-    279:280:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):209 -> r
+    279:280:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):227 -> r
     281:284:java.lang.Boolean kotlin.coroutines.jvm.internal.Boxing.boxBoolean(boolean):20:20 -> r
-    281:284:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):209 -> r
-    285:291:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):209:209 -> r
+    281:284:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):227 -> r
+    285:291:java.lang.Object com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel$recall$1.invokeSuspend(java.lang.Object):227:227 -> r
     292:309:java.lang.Object invokeSuspend(java.lang.Object):88:88 -> r
     310:311:com.omarkarimli.calculator.domain.usecase.settings.SetAngleModeUseCase com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel.access$getSetAngleMode$p(com.omarkarimli.calculator.presentation.calculator.CalculatorViewModel):36:36 -> r
     310:311:java.lang.Object invokeSuspend(java.lang.Object):89 -> r
